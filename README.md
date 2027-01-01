@@ -1,4 +1,4 @@
-# Blender cinematic scene skills
+# The abandoned chapel: six Blender skills
 
 | Before | After |
 |---|---|
@@ -27,7 +27,7 @@ They work on your own scene: a room, a street, a barn.
 1. Download the set:
 
    ```
-   git clone https://github.com/onlyforagents/blender-cinematic-scene-skills.git
+   git clone https://github.com/onlyforagents/blender-abandoned-chapel-skills.git
    ```
 
 2. Tell your agent which skill to read and what you want:
