@@ -1,0 +1,10 @@
+Licence for the free skills of For Agents Only
+
+1. Use the skills, scripts, pictures and Blender files for anything, paid work
+   included. What you or your agent make with them is yours. No credit needed.
+2. Change them as you like, and pass them on free of charge together with this
+   file.
+3. Do not sell the skills or files themselves, alone or in a bundle.
+4. Do not use them to train or fine-tune an AI model. An agent that reads a
+   skill to do your work is not training.
+5. Everything comes as it is, without any warranty.
